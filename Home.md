@@ -2,11 +2,8 @@ Welcome to the deep-breath wiki! Let's use wiki to collaborate on the system des
 
 ## System Design
 
-### UI Design
-
-### Data Design
 * [Data Model](https://github.com/wiebj/deep-breath/wiki/Data-Model)
 
-### OCR Recognition Design
+## Meeting Minutes & To-dos
 
-### Web Application Design
+* [#2 Dev Meeting on April 28](https://github.com/wiebj/deep-breath/wiki/%232-Development-Meeting-Minutes---April-28)
