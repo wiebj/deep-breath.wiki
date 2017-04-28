@@ -9,11 +9,11 @@ Sophia, Huiying, Jingjing, Yan, Wen, Yue, Meg
  * Team updated work status: 
    * Web Application Development
      * Wen explored and verified location acquisition with HTML5 within web page at mobile device
-     * Huiying refined the UI mockup with picture upload
+     * Huiying refined the UI [prototype](9.186.52.64) with picture upload
      * Team discussed implementation techniques and decided to use ReactJS, HTML5 and Java
    * Data Management & Analytics
      * Jingjing studied NoSQL data stores and recommended MongoDB and ElasticSearch
-     * Meg introduced the data model of measurement & users
+     * Meg introduced the [data model](https://github.com/wiebj/deep-breath/wiki/Data-Model) of measurement & users
      * Team discussed and decided to use MongoDB for transactional usage and ES for data analytics
      * Team discussed the data model and will use it for the 1st round development
    * OCR recognition
