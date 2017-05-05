@@ -7,3 +7,4 @@ Welcome to the deep-breath wiki! Let's use wiki to collaborate on the system des
 ## Meeting Minutes & To-dos
 
 * [#2 Dev Meeting on April 28](https://github.com/wiebj/deep-breath/wiki/%232-Development-Meeting-Minutes---April-28)
+* [#3 Dev Meeting on May 5](https://github.com/wiebj/deep-breath/wiki/%233-Development-Meeting-Minutes-May-5)
