@@ -26,6 +26,7 @@ Sophia, Huiying, Qing, Luna, Wen, Meg
            * Usage scenarios: recognition @ client vs. server?
            * explore tesseract lib
 ### To-dos: 
+* Deploy the app into our server - Huiying
 * Evaluate OCR tools and recommend a solution  － Qing & Sophia
 * Define data analysis scenarios  － Meg & Jingjing & Li
 * UX design by use cases (e.g. excat indoor store, explore on map, recommendation list) - Huiying & Wen
