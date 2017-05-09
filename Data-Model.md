@@ -4,8 +4,8 @@ Measurement specifies air quality measurement results provided by users. It incl
 {
     "id": "b7fad9e0-2bb5-11e7-93ae-92361f002671",
     "timestamp": "1493292468",
-    "source": "img001",
-    "user": "dp001",
+    "img_path": "img001.jpg",
+    "userId": "dp001",
     "location": {
         "lan": 50.3,
         "lng": 30,
