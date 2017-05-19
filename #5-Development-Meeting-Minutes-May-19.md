@@ -1,33 +1,37 @@
 ### Attendee: 
-Qign, Huiying, Wen, Sophia, Meg
+Qign, Huiying, Sophia, Jingjing, Wen, Meg
+
+### Milestones: an initial version by May 31st
 
 ### Minutes:
  * Walk thru to-do list 
-     * Apply a VM in yellow zone and set up https to solve iOS issue - Meg/Huiying
-     * Evaluate OCR tools － Qing & Sophia
-     * Find a solution to locate a indoor shop -Huiying & Wen
+     * Apply a VM in yellow zone and set up https to solve iOS issue - done
+     * Evaluate OCR tools － select pyocr as our solution. will develop rest apis to package 
+     * Find a solution to locate a indoor shop - done
      * Refine data model and populate sample data － Meg & Jingjing
      * Study image compression solutions - Wen
      * Develop simple user management models - Huiying
  * Team updated work status: 
    * Web Application Development
-     * deployed the app to our server. it can be access via http://9.186.91.114
-     * Implment UI for image upload
-     * Got feedback from ANav and indoor API is not publicly available 
-     * We-chat identity service needs stamped certificate. we decided to implement simple user management capability.
+     * Image compression solutions
+     * Implement UI for image upload
+     * Issue: how to display the layer
    * Data Management & Analytics
-     * Refined data models based on the ANav data we can get
-     * defined first batch scenarios for anomaly detection - anomalous data detection and anomalous user detection
+     * Developing data sampling app to store data into 
+     * Refined data model and inserted sample data into mongodb
    * OCR recognition
-     * Image direction may impact the recognition quality. In first version, we'll rely on end users to ensure the image quality and directions.  
-     * will try open source libraries to recognize at server side.  
-     * Need solutions to mediate accuracy gap. 
+     * selected pyocr as our solution. 
+     * will develop REST APIs
+     * will test pyocr with our testing images
+     * images will be stored into file system
+     * issues: how to map recognized data into our measurements? 
 
 ### To-dos: 
-* Apply a VM in yellow zone and set up https to solve iOS issue - Meg/Huiying
-* Evaluate OCR tools － Qing & Sophia
-* Find a solution to locate a indoor shop -Huiying & Wen
-* Refine data model and populate sample data － Meg & Jingjing
-* Study image compression solutions - Wen
-* Develop simple user management models - Huiying
+* Explore a solution to display measurement results as highlighted area- Huiying/Wen
+* Test image compression tool with our measurement images － Wen
+* Load data from db and display them on the map - Huiying/Meg/Jingjing
+* Validate data model and populate sample data － Meg & Jingjing
+* Import sample data into Elasticsearch - Meg
+* Implement REST API for ocr reconition with pyocr - Qing
+* test pyocr with our measurement images and tune parameters for better results - Sophia
 * Each group will push forward the work and update progresses in next meeting -All
