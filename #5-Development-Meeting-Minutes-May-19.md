@@ -8,12 +8,12 @@ Qign, Huiying, Sophia, Jingjing, Wen, Meg
      * Apply a VM in yellow zone and set up https to solve iOS issue - done
      * Evaluate OCR tools － select pyocr as our solution. will develop rest apis to package 
      * Find a solution to locate a indoor shop - done
-     * Refine data model and populate sample data － Meg & Jingjing
-     * Study image compression solutions - Wen
-     * Develop simple user management models - Huiying
+     * Refine data model and populate sample data － done, need verification in web app
+     * Study image compression solutions - done
+     * Develop simple user management models - ongoing
  * Team updated work status: 
    * Web Application Development
-     * Image compression solutions
+     * Identified image compression solutions
      * Implement UI for image upload
      * Issue: how to display the layer
    * Data Management & Analytics
