@@ -9,7 +9,7 @@ Measurement specifies air quality measurement results provided by users. It incl
         "lan": 116.335305,
         "lng": 40.030085,
         "indoor": {
-            "lan": 50.3,
+            "lan": 116.335305,
             "lng": 40.030085
         },
         "shopid": "B000AA1UZV",
