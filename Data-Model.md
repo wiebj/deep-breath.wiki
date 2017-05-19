@@ -3,22 +3,19 @@ Measurement specifies air quality measurement results provided by users. It incl
 ```
 {
     "id": "b7fad9e0-2bb5-11e7-93ae-92361f002671",
-    "timestamp": "1493292468",
-    "img_path": "img001.jpg",
+    "timestamp": "1495158657",
     "userId": "dp001",
     "location": {
-        "lan": 50.3,
-        "lng": 30,
+        "lan": 116.335305,
+        "lng": 40.030085,
         "indoor": {
             "lan": 50.3,
-            "lng": 30
+            "lng": 40.030085
         },
-        "buildingid": "0010",
-        "floor": 2,
-        "shopid": "0023343",
-        "typecode": "01",
-        "amap_type": "1",
-        "name_cn": "kfc"
+        "shopid": "B000AA1UZV",
+        "typecode": "050106",
+        "address": "清河中街68号华润·五彩城东区F5层L562",
+        "name_cn": "外婆家(五彩城店)"
     },
     "measurement": [
         {
@@ -56,6 +53,8 @@ User specifies users in Deep Breading system who provide and/or consume air qual
 {
     "id": "dp001",
     "name": "WIE",
+    "email": "wie_bj@ieee.org",
+    "password": "1234546",
     "type": "individual",
     "register-time": "1493292468",
     "last-login-time": "1493292468",
