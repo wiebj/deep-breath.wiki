@@ -1,6 +1,6 @@
 ## Measurement
 Measurement specifies air quality measurement results provided by users. It includes the id, timestamp, source, contributed user, indoor location, measurement results.    
-Current data in Mongo DB
+**Current data in Mongo DB**
 ```
 {
   "_id" : ObjectId("591e978be49b6f1030f85bd9"),
@@ -33,7 +33,7 @@ Current data in Mongo DB
   "timestamp" : "Mon May 08 03:47:00 EDT 2017"
 } 
 ```
-Original Design
+**Original Design**
 ```
 {
     "id": "b7fad9e0-2bb5-11e7-93ae-92361f002671",
