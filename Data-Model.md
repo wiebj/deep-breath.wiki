@@ -23,6 +23,7 @@ Measurement specifies air quality measurement results provided by users. It incl
   "poiweight" : [],
   "adname" : "海淀区",
   "name" : "眉州东坡酒楼(华润五彩城)",
+  "floor" : 2,
   "location" : {
     "lng" : 116.336152,
     "lat" : 40.029801
