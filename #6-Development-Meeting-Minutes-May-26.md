@@ -28,10 +28,10 @@ Qing, Huiying, Sophia, Jingjing, Wen, Meg
      * issues: recognition quality needs improve
 
 ### To-dos: 
-* Solve layer issue - Huiying/Wen
-* Implement input form with more info - Huiyi
-* Set up tool to import data from mongodb to es - Meg
-* Define Grok filters to index data - Jingjing/Meg
+* Solve floor info acquisition issue - Huiying/Wen
+* Implement the measurement upload form to allow users input measurement or upload images - Huiyi
+* Set up the tool to import data from mongodb to ES - Meg
+* Develop the grok filter to index measurement data - Jingjing/Meg
 * Design the REST API and integration with web app - Qing
-* test embeded OCR on Ubuntu with our measurement images and tune parameters for better results - Sophia/Qing
+* Test embeded OCR on Ubuntu with our measurement images and tune parameters for better results - Sophia/Qing
 * Each group will push forward the work and update progresses in next meeting -All
