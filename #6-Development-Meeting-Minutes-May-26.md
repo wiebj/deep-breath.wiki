@@ -1,5 +1,5 @@
 ### Attendee: 
-Qign, Huiying, Sophia, Jingjing, Wen, Meg
+Qing, Huiying, Sophia, Jingjing, Wen, Meg
 
 ### Milestones: an initial version by May 31st
 
