@@ -1,5 +1,5 @@
 ### Attendee: 
-Huiying, Sophia, Wen, Meg
+Huiying, Sophia, Wen, Jingjing, Meg
 
 ### Latest version of apps
     深呼吸 Web APP - https://9.186.91.114
