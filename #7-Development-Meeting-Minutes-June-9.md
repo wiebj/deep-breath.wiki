@@ -31,7 +31,7 @@ Huiying, Sophia, Wen, Jingjing, Meg
      * need help integration with Web App
 
 ### To-dos:
- * Play and test web app and feedback issues/comments via wechat/sametime/email (Hui Ying LG Gong)- All
+ * Play and test web app and feedback issues/comments via wechat/sametime/email (Hui Ying LG Gong/China/Contr/IBM)- All
  * Complete the first version of web app and fix issues - Huiying & Qiwen
  * Develop and test the OCR recognition APIs - Qing & Sophia
  * Test and tune OCR recognition APIs with original images and compressed images - Sophia
