@@ -30,11 +30,11 @@ Huiying, Sophia, Wen, Meg
      * need test & tune the recognition accuracy 
      * need help integration with Web App
 
-### To-dos: 
-     * Play and test web app and feedback issues/comments via wechat/sametime/email (Hui Ying LG Gong)- All
-     * Complete the first version of web app and fix issues - Huiying & Qiwen
-     * Develop and test the OCR recognition APIs - Qing & Sophia
-     * Test and tune OCR recognition APIs with original images and compressed images - Sophia
-     * Develop an data service to match building based on shops' address - Meg & Jingjing
-     * Integrate the app with data services - Huiying & Meg & Jingjing
-     * Integrate the app with OCR recognition service - Huiying & Qing & Sophia 
+### To-dos:
+ * Play and test web app and feedback issues/comments via wechat/sametime/email (Hui Ying LG Gong)- All
+ * Complete the first version of web app and fix issues - Huiying & Qiwen
+ * Develop and test the OCR recognition APIs - Qing & Sophia
+ * Test and tune OCR recognition APIs with original images and compressed images - Sophia
+ * Develop an data service to match building based on shops' address - Meg & Jingjing
+ * Integrate the app with data services - Huiying & Meg & Jingjing
+ * Integrate the app with OCR recognition service - Huiying & Qing & Sophia
