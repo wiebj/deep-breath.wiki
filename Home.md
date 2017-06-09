@@ -5,7 +5,7 @@ Welcome to the deep-breath wiki! Let's use wiki to collaborate on the system des
 * [Data Model](https://github.com/wiebj/deep-breath/wiki/Data-Model)
 
 ## Meeting Minutes & To-dos
-
+* [#7 Dev Meeting on June 9](https://github.com/wiebj/deep-breath/wiki/%237-Development-Meeting-Minutes-June-9)
 * [#6 Dev Meeting on May 26](https://github.com/wiebj/deep-breath/wiki/%236-Development-Meeting-Minutes-May-26)
 * [#5 Dev Meeting on May 19](https://github.com/wiebj/deep-breath/wiki/%235-Development-Meeting-Minutes-May-19)
 * [#4 Dev Meeting on May 12](https://github.com/wiebj/deep-breath/wiki/%234-Development-Meeting-Minutes-May-12)
