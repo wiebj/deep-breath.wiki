@@ -1,7 +1,8 @@
 ### Attendee: 
 Huiying, Sophia, Wen, Meg
 
-### latest version - https://9.186.91.114
+### Latest version of apps
+    深呼吸 Web APP - https://9.186.91.114
     Data dashboard - http://9.186.91.114:5601
 
 ### Minutes:
