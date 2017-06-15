@@ -5,7 +5,7 @@ Measurement specifies air quality measurement results provided by users. It incl
 {
   "_id" : ObjectId("591e978be49b6f1030f85bd9"), 
   "timestamp" : "Mon May 08 03:47:00 EDT 2017",
-  "id" : "B000A9JIRR",
+  "shopId" : "B000A9JIRR",
   "location" : "116.336152,40.029801", 
   "buildingId" : "bld001", 
   "floor" : 2,
