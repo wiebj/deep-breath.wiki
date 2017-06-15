@@ -1,5 +1,31 @@
 ## Measurement
-Measurement specifies air quality measurement results provided by users. It includes the id, timestamp, source, contributed user, indoor location, measurement results.    
+Measurement specifies air quality measurement results provided by users. It includes the id, timestamp, source, contributed user, indoor location, measurement results. 
+**Minimum Data Design**
+```
+{
+  "_id" : ObjectId("591e978be49b6f1030f85bd9"), 
+  "timestamp" : "Mon May 08 03:47:00 EDT 2017"
+  "id" : "B000A9JIRR",
+  "location" : "116.336152,40.029801", 
+  "floor" : 2,
+  "address" : "清河中街68号华润五彩城2期6层L655(近橡树湾、力度家园)", 
+  "pname" : "北京市", 
+  "biz_type" : "diner", //optional
+  "cityname" : "北京市",
+  "adname" : "海淀区",
+  "name" : "眉州东坡酒楼(华润五彩城)",
+  "type" : "餐饮服务;中餐厅;四川菜(川菜)", //optional
+  "userId" : "WIE0", 
+  "measurement" : [{
+      "unit" : "cm",
+      "metrics" : "pm25",
+      "value" : 64
+    }],
+  "img_path" : "/var/www/img/Chrysanthemum6755be7994005b8c.jpg" //optional
+} 
+```
+
+   
 **Current data in Mongo DB**
 ```
 {
