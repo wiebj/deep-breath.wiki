@@ -116,6 +116,7 @@ Building specifies a list of buildings which contain shops.
   "location" : "116.336152,40.029801", 
   "address" : "清河中街68号华润五彩城", 
   "pname" : "北京市", 
+  "cityname" : "北京市", 
   "adname" : "海淀区",
   "name" : "华润五彩城",
 } 
