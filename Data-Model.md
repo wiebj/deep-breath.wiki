@@ -10,7 +10,8 @@ Measurement specifies air quality measurement results provided by users. It incl
   "buildingId" : "bld001", 
   "floor" : 2,
   "address" : "清河中街68号华润五彩城2期6层L655(近橡树湾、力度家园)", 
-  "pname" : "北京市", 
+  "cityname" : "北京市"，     //城市名称
+  "pname" : "北京市",         //省名称
   "adname" : "海淀区",
   "name" : "眉州东坡酒楼(华润五彩城)",
   "type" : "餐饮服务;中餐厅;四川菜(川菜)", //optional
