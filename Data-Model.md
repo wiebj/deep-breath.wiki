@@ -112,7 +112,7 @@ Building specifies a list of buildings which contain shops.
 ```
 {
   "_id" : ObjectId("591e978be49b6f1030f85bd9"), 
-  "id" : "bld001",
+  "buildingId" : "bld001",
   "location" : "116.336152,40.029801", 
   "address" : "清河中街68号华润五彩城", 
   "pname" : "北京市", 
@@ -124,7 +124,7 @@ Building specifies a list of buildings which contain shops.
 User specifies users in Deep Breading system who provide and/or consume air quality measurement results. 
 ```
 {
-    "id": "dp001",
+    "userId": "dp001",
     "name": "WIE",
     "email": "wie_bj@ieee.org",
     "password": "1234546",
