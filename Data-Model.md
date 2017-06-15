@@ -7,7 +7,7 @@ Measurement specifies air quality measurement results provided by users. It incl
   "timestamp" : "Mon May 08 03:47:00 EDT 2017",
   "id" : "B000A9JIRR",
   "location" : "116.336152,40.029801", 
-  "buildingid" : "bld001", 
+  "buildingId" : "bld001", 
   "floor" : 2,
   "address" : "清河中街68号华润五彩城2期6层L655(近橡树湾、力度家园)", 
   "pname" : "北京市", 
