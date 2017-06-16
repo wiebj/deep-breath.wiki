@@ -16,12 +16,12 @@ Measurement specifies air quality measurement results provided by users. It incl
   "name" : "眉州东坡酒楼(华润五彩城)",
   "type" : "餐饮服务;中餐厅;四川菜(川菜)", //optional
   "userId" : "WIE0", 
-  "measurement" : [{
-      "unit" : "cm",
-      "metrics" : "pm25",
-      "value" : 64
-    }],
   "img_path" : "/var/www/img/Chrysanthemum6755be7994005b8c.jpg" //optional
+  "pa" : 0.03,
+  "pm25" : 30,
+  "pm10" : 30,
+  "rh" : 50,
+  "temp" : 26,
 } 
 ```   
 **Current data in Mongo DB**
