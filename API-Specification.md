@@ -11,7 +11,7 @@
   "name" : "眉州东坡酒楼(华润五彩城)",
 }
 ```
-### Response Body: 
+### Response Body (a building matched): 
 ```
 {
   "location" : "116.336152,40.029801", 
@@ -20,5 +20,11 @@
   "pname" : "北京市", 
   "adname" : "海淀区",
   "name" : "华润五彩城"
+}
+```
+### Response Body(no building matched): 
+```
+{
+  "buildingid" : "000000", 
 }
 ```
