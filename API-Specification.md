@@ -1,7 +1,7 @@
-##GetBuilding
-###Get building id given shop info
-###Method: ```Get```
-###Request body: 
+## GetBuilding
+### Get building id given shop info
+### Method: ``` Get ```
+### Request body: 
 ```
 {
   "location" : "116.336152,40.029801", 
@@ -11,7 +11,7 @@
   "name" : "眉州东坡酒楼(华润五彩城)",
 }
 ```
-###Response Body: 
+### Response Body: 
 ```
 {
   "location" : "116.336152,40.029801", 
