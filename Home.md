@@ -3,7 +3,7 @@ Welcome to the deep-breath wiki! Let's use wiki to collaborate on the system des
 ## System Design
 
 * [Data Model](https://github.com/wiebj/deep-breath/wiki/Data-Model)
-* [API Specification](https://github.com/wiebj/deep-breath/wiki/API-Specification)
+* [Data Service API Specification](https://github.com/wiebj/deep-breath/wiki/Data-Service-API-Specification)
 
 ## Meeting Minutes & To-dos
 * [#7 Dev Meeting on June 9](https://github.com/wiebj/deep-breath/wiki/%237-Development-Meeting-Minutes-June-9)
