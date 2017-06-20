@@ -30,7 +30,7 @@ for no building matched:
 }
 ```
 
-example: 
+API Deployment: 
 ``` 
 http://9.186.91.114:8080/iso_utf-8/getBuilding?jsonString={
   "location" : "116.336152,40.029801", 
