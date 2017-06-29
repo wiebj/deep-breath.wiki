@@ -119,6 +119,9 @@ Building specifies a list of buildings which contain shops.
   "cityname" : "北京市", 
   "adname" : "海淀区",
   "name" : "华润五彩城",
+  "pcode" : "110000",
+  "citycode" : "010",
+  "adcode" : "110108",
 } 
 ```
 ## User
