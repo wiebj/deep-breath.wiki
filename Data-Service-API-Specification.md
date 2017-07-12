@@ -1,4 +1,4 @@
-# GetBuilding: Get building id given shop info
+## GetBuilding: Get building id given shop info
 ### ``` /getBuilding?jsonString={} ```
 ### Method: ``` Get ```
 ### Request body: 
@@ -41,7 +41,7 @@ Response Example:
 {"location":"40.030202,116.334441","buildingId":"bld000001","address":"清河中街68号","pname":"北京市","cityname" : "北京市","adname":"海淀区","name":"华润·五彩城"}
 ```
 
-# Get Averaged Measurements given filtered conditions (by adname, by building, by building&floor, by shopid)
+## Get Averaged Measurements given filtered conditions (by adname, by building, by building&floor, by shopid)
 ### ``` /deep_breathing/Measurement/_search ```
 ### Method: ``` POST```
 ### Request body: 
@@ -108,11 +108,6 @@ Response Example:
                                                 "field": "temp"
                                             }
                                         },
-                                        "floor_avg": {
-                                            "avg": {
-                                                "field": "floor"
-                                            }
-                                        },
                                         "pa_avg": {
                                             "avg": {
                                                 "field": "pa"
@@ -139,7 +134,7 @@ Response Example:
 ```
 {
 
-    "took": 13,
+    "took": 10,
     "timed_out": false,
     "_shards": {
         "total": 5,
@@ -200,9 +195,6 @@ Response Example:
                                                                 "lat": 40.03033499233425,
                                                                 "lon": 116.33225994184613
                                                             }
-                                                        },
-                                                        "floor_avg": {
-                                                            "value": 4
                                                         }
                                                     }
                                                 ]
@@ -239,9 +231,6 @@ Response Example:
                                                                 "lat": 40.03043691627681,
                                                                 "lon": 116.33480586111546
                                                             }
-                                                        },
-                                                        "floor_avg": {
-                                                            "value": 4
                                                         }
                                                     }
                                                 ]
@@ -288,9 +277,6 @@ Response Example:
                                                                 "lat": 40.02980098128319,
                                                                 "lon": 116.33614998310804
                                                             }
-                                                        },
-                                                        "floor_avg": {
-                                                            "value": 6
                                                         }
                                                     }
                                                 ]
